@@ -1,4 +1,4 @@
-# IssueFlow (backend scaffold)
+# TrackIt (backend scaffold)
 
 This repository contains a Django + DRF backend scaffold for IssueFlow: a bug tracking and workflow management system.
 
